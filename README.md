@@ -9,16 +9,25 @@
 
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Python+Developer;Web+Developer;AI+Enthusiast;Problem+Solver" alt="Typing SVG" />
+</div>
+
 Software developer from Kenya 🇰🇪 building practical tools, AI-assisted systems, and modern web experiences.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Python+Developer;Web+Developer;AI+Enthusiast;Problem+Solver" alt="Typing SVG" />
-</p>
-
 ## About Me
-I enjoy building solutions that solve real problems — from cataloging and library systems to productivity apps, automation utilities, and media tools. I’m passionate about continuous learning, open-source contribution, and creating software that is useful, clean, and impactful.
 
-I like turning ideas into working tools that help people work smarter, organize information, and automate repetitive tasks.
+I enjoy turning ideas into useful digital products. From cataloging and library systems to productivity apps, automation utilities, and media tools, I like building solutions that solve real problems and make everyday workflows easier.
+
+I’m passionate about learning, shipping useful tools, and creating software that feels intentional and effective.
+
+## What I Build
+
+- AI-assisted cataloging and discovery systems
+- Productivity and task management tools
+- Web apps for business and personal workflows
+- Automation utilities and backend tools
+- Media and live-capture platforms
 
 ## Tech Stack
 
@@ -46,24 +55,9 @@ I like turning ideas into working tools that help people work smarter, organize 
 
 ### Backend / Systems
 - Python applications
-- API-style utility tools
-- Network and system utilities
-- Data processing and automation
-
-### Special Projects
-- AI-assisted cataloging systems
-- Library automation tools
-- Web productivity apps
-- Video/live capture tools
-- Property management prototypes
-- Utility apps and developer tools
-
-## Core Strengths
-- Product thinking and practical problem solving
-- Frontend interface design and user-centered UX
-- Backend utility and automation development
-- Data handling, scripting, and systems work
-- Building tools that simplify everyday workflows
+- Utility and automation tools
+- API-style services and scripts
+- Data processing and workflow tools
 
 ## Featured Projects
 
@@ -104,6 +98,7 @@ A utility to inspect connected network history and network details.
 - Stack: Python
 
 ## Current Focus
+
 - Open-source contributions
 - AI-assisted software
 - Python and web development
@@ -112,6 +107,7 @@ A utility to inspect connected network history and network details.
 - Exploring practical AI applications in real-world systems
 
 ## Open to
+
 - Open-source collaboration
 - Product and web app development
 - Backend and utility tool development
@@ -129,19 +125,22 @@ A utility to inspect connected network history and network details.
 </div>
 
 ## Connect
+
 - GitHub: https://github.com/Peterbrax-72
 - LinkedIn: https://www.linkedin.com/in/peter-baraka-231b7a389
 - Portfolio: https://www.pinchezmedia254.netlify.app
 - Email: peterbrax25@gmail.com
 
 ## Goals
+
 - Build more impactful products
 - Increase contributions to open-source projects
-- Get stronger visibility in the Kenyan developer community
-- Continue learning and shipping useful software
+- Strengthen my presence in the Kenyan developer community
+- Keep learning and shipping useful software
 - Create tools that solve meaningful everyday problems
 
-## Let's Build Something Useful
+## Let’s Build Something Useful
+
 I’m always open to collaboration, interesting ideas, and projects that make a difference. If you’re building something impactful, I’d love to connect.
 
 Made with ❤️ from Kenya 🇰🇪
